@@ -1,0 +1,26 @@
+{
+  "dev": {
+    "driver": "pg",
+    "host": "localhost",
+    "port": 5432,
+    "user": "postgres",
+    "password": "PrimeTime100@",
+    "database": "burge_studio_db"
+  },
+  "test": {
+    "driver": "pg",
+    "host": "localhost",
+    "port": 5432,
+    "user": "postgres",
+    "password": "PrimeTime100@",
+    "database": "burge_studio_test_db"
+  },
+  "prod": {
+    "driver": "pg",
+    "host": "${DATABASE_HOST}",
+    "port": "${DATABASE_PORT}",
+    "user": "${DATABASE_USER}",
+    "password": "${DATABASE_PASSWORD}",
+    "database": "${DATABASE_NAME}"
+  }
+}
